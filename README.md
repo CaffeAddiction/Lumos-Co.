@@ -10,7 +10,7 @@ Tek dosyalık statik bir site. Derleme adımı yok; `index.html` dosyasını tar
 |---|---|
 | Giriş | Başlık, teklif düğmesi, üç öne çıkan rakam |
 | Sonuçlar | Ersen Atan (93 başvuru, 30 günde), Cemre Özcan (683 site ziyareti), İlişki Testleri (500 bin gösterim) |
-| İşler | 4 web sitesi (masaüstü + telefon ekran görüntüsü) ve 5 Instagram hesabı |
+| İşler | 4 web sitesi (masaüstü + telefon ekran görüntüsü) ve 6 Instagram hesabı |
 | Hizmetler | Reklam yönetimi, sosyal medya, web sitesi, e-ticaret, içerik, yerel SEO |
 | İletişim | WhatsApp, telefon, e-posta, Instagram (henüz eklenmedi) |
 
