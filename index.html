@@ -187,22 +187,13 @@ section[id], article[id], li[id] { scroll-margin-top: 16px; }
 
 /* Hizmet kartları: köşede ışık */
 .svc { display: grid; gap: 14px; }
-.svc-card { position: relative; isolation: isolate; overflow: hidden; overflow: clip; display: grid; grid-template-rows: auto auto 1fr auto; gap: .8rem; padding: 1.5rem 1.35rem 1.35rem; border-radius: var(--r); border: 1px solid var(--line); background: var(--surface); }
+.svc-card { position: relative; isolation: isolate; overflow: hidden; overflow: clip; display: grid; grid-template-rows: auto auto 1fr; gap: .8rem; padding: 1.5rem 1.35rem 1.6rem; border-radius: var(--r); border: 1px solid var(--line); background: var(--surface); }
 .svc-card::before { content: ""; position: absolute; z-index: -1; width: 75%; aspect-ratio: 1; top: -38%; right: -28%; border-radius: 50%; background: radial-gradient(closest-side, rgba(47, 71, 242, .55), transparent); filter: blur(8px); }
 .svc-card:nth-child(even)::before { top: auto; right: auto; bottom: -40%; left: -30%; background: radial-gradient(closest-side, rgba(255, 130, 60, .45), transparent); }
 .s-ic { width: 46px; height: 46px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--line-2); background: rgba(255, 255, 255, .05); }
 .s-ic svg { width: 22px; height: 22px; }
 .svc-card h3 { font-family: var(--f-display); font-weight: 400; font-stretch: 85%; font-size: 1.6rem; line-height: 1.12; }
 .svc-card > p { color: var(--ink-2); font-size: 1rem; }
-.s-ex { display: flex; align-items: center; gap: .65rem; min-height: 52px; margin-top: .3rem; padding: .45rem .8rem .45rem .55rem; border-radius: 12px; border: 1px solid var(--line); background: rgba(0, 0, 0, .45); text-decoration: none; color: inherit; transition: border-color .2s; }
-.s-ex:hover { border-color: var(--line-2); }
-.s-ex-k { flex: none; font-size: .76rem; font-weight: 700; padding: .22rem .45rem; border-radius: 6px; background: rgba(255, 255, 255, .1); }
-.s-av { flex: none; width: 30px; height: 30px; border-radius: 50%; object-fit: cover; object-position: top; border: 1px solid var(--line-2); }
-.s-av.kare { border-radius: 7px; }
-.s-ex-t { flex: 1; min-width: 0; font-size: .94rem; line-height: 1.3; color: var(--ink-2); }
-.s-ex-t b { color: var(--ink); font-weight: 700; margin-right: .35rem; }
-.s-ex > svg { flex: none; width: 16px; height: 16px; color: var(--ink-3); transition: transform .2s, color .2s; }
-.s-ex:hover > svg { transform: translateY(2px); color: var(--ink); }
 
 /* Süreç */
 .steps { display: grid; gap: 2.75rem; max-width: 1000px; margin-inline: auto; }
@@ -324,10 +315,10 @@ a.c-row[href]:hover .c-go, a.c-row[href]:focus-visible .c-go { background: var(-
           <img src="img/av-alya.webp" width="160" height="160" alt="">
           <img src="img/av-anka.webp" width="160" height="160" alt="">
         </div>
-        <span><b>8 markayla</b><br>çalışıyoruz</span>
+        <span><b>+10 marka</b> ile<br>iş birliği yapıyoruz</span>
       </div>
-      <h1 class="d h1" id="h-ust">Markanızı daha çok kişi görsün, daha çok kişi <em>arasın.</em></h1>
-      <p class="lede">Instagram ve Facebook reklamları, sosyal medya yönetimi ve web siteleri tek ekipte. Bu sayfadaki rakamların hepsi gerçek kampanyalardan.</p>
+      <h1 class="d h1" id="h-ust">Markanızı <em>ölçeklendirelim.</em></h1>
+      <p class="lede">İnsanlara markanızı konuşturuyoruz. Reklamdan içeriğe, web sitesinden Instagram’a her şey tek ekipte.</p>
       <div class="hero-cta">
         <a class="btn btn-cta" href="#iletisim">Teklif alın</a>
         <a class="btn btn-line" href="#sonuclar">Sonuçları görün</a>
@@ -369,7 +360,6 @@ a.c-row[href]:hover .c-go, a.c-row[href]:focus-visible .c-go { background: var(-
       <div class="sec-head">
         <span class="pill">Sonuçlar</span>
         <h2 class="d h2" id="h-sonuc">Rakamlar <em>ortada.</em></h2>
-        <p>Müşterilerimizin reklam ve hesap panellerinden alınan rakamlar. Karta dokununca hesap açılır.</p>
       </div>
 
       <div class="slider" data-slider>
@@ -433,7 +423,6 @@ a.c-row[href]:hover .c-go, a.c-row[href]:focus-visible .c-go { background: var(-
       <div class="sec-head">
         <span class="pill">Web siteleri</span>
         <h2 class="d h2" id="h-isler">Markaya özel <em>siteler.</em></h2>
-        <p>Dördü de yayında. Kaydırın, görsele dokunup siteyi açın.</p>
       </div>
 
       <div class="slider" data-slider>
@@ -505,7 +494,6 @@ a.c-row[href]:hover .c-go, a.c-row[href]:focus-visible .c-go { background: var(-
       <div class="sec-head">
         <span class="pill">Instagram</span>
         <h2 class="d h2" id="h-ig">Yönettiğimiz <em>hesaplar.</em></h2>
-        <p>Altı hesap, her biri kendi sesiyle. Dokunun, profil açılsın.</p>
       </div>
       <ul class="accts">
         <li><a class="acct" href="https://www.instagram.com/iliskitestlerii_/" target="_blank" rel="noopener">
@@ -559,44 +547,38 @@ a.c-row[href]:hover .c-go, a.c-row[href]:focus-visible .c-go { background: var(-
       <div class="sec-head">
         <span class="pill">Hizmetler</span>
         <h2 class="d h2" id="h-hizmet">Size nasıl <em>yardımcı</em> olabiliriz?</h2>
-        <p>Tasarım, reklam ve yazılım aynı ekipte. Her kartın altındaki örneğe dokunun, sayfada o işe gidin.</p>
+        <p>Tasarım, reklam ve yazılım aynı ekipte.</p>
       </div>
       <ul class="svc">
         <li class="svc-card">
           <span class="s-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15 9.5a3 3 0 0 1 0 5"/><path d="M18 7a7 7 0 0 1 0 10"/></svg></span>
           <h3>Reklam yönetimi</h3>
           <p>Instagram ve Facebook’ta başvuru, mesaj ve site ziyareti getiren kampanyalar.</p>
-          <a class="s-ex" href="#res-ea"><span class="s-ex-k">Örnek</span><img class="s-av" src="img/av-ea.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><span class="s-ex-t"><b>Ersen Atan</b>30 günde 93 başvuru</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
         </li>
         <li class="svc-card">
           <span class="s-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><path d="M8 14h3M8 17h6"/></svg></span>
           <h3>Sosyal medya yönetimi</h3>
           <p>İçerik planı, tasarım, reels ve hesap yönetimi.</p>
-          <a class="s-ex" href="#res-iliski"><span class="s-ex-k">Örnek</span><img class="s-av" src="img/av-iliski.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><span class="s-ex-t"><b>İlişki Testleri</b>500 bin kez görüldü</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
         </li>
         <li class="svc-card">
           <span class="s-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18"/><path d="M6.5 6.5h.01M9 6.5h.01"/></svg></span>
           <h3>Web sitesi</h3>
           <p>Telefonda hızlı açılan, form ve WhatsApp bağlantılı kurumsal siteler.</p>
-          <a class="s-ex" href="#site-cemre"><span class="s-ex-k">Örnek</span><img class="s-av kare" src="img/cemre-m.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><span class="s-ex-t"><b>Cemre Özcan</b>randevu ve ön görüşme formu</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
         </li>
         <li class="svc-card">
           <span class="s-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8h13l-1 12.5h-11z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></span>
           <h3>E-ticaret</h3>
           <p>ikas üzerinde markaya özel tema ve ürün kişiselleştirme.</p>
-          <a class="s-ex" href="#site-yugo"><span class="s-ex-k">Örnek</span><img class="s-av kare" src="img/yugo-m.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><span class="s-ex-t"><b>Yugo Wood Art</b>ürüne kazıma stüdyosu</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
         </li>
         <li class="svc-card">
           <span class="s-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1-4.5L15.5 5a2.1 2.1 0 0 1 3 3L8 18.5z"/><path d="M13.5 7l3 3"/></svg></span>
           <h3>İçerik ve illüstrasyon</h3>
           <p>Markaya özel karakter, bilgi kartı ve kampanya görselleri.</p>
-          <a class="s-ex" href="#ig-alya"><span class="s-ex-k">Örnek</span><img class="s-av" src="img/av-alya.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><span class="s-ex-t"><b>Alya</b>7,1 bin takipçi, 12 gönderi</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
         </li>
         <li class="svc-card">
           <span class="s-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
           <h3>Yerel SEO</h3>
           <p>İlçe ve hizmet sayfalarıyla Google aramalarında görünmek.</p>
-          <a class="s-ex" href="#site-prime"><span class="s-ex-k">Örnek</span><img class="s-av kare" src="img/prime-m.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><span class="s-ex-t"><b>Prime Rent a Car</b>Denizli, Pamukkale, havalimanı sayfaları</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
         </li>
       </ul>
     </div>
